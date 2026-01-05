@@ -1,0 +1,19 @@
+# Python cache / virtual env
+__pycache__/
+.venv/
+
+# Data and model outputs (never commit)
+data/
+outputs/
+figures/
+*.nc
+*.tif
+*.csv
+
+# Generated example figures
+examples/*.png
+
+# Config / secrets
+*.env
+config*.yml
+config*.yaml
