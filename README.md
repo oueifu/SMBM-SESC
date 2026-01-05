@@ -1,3 +1,7 @@
+[![DOI](https://zenodo.org/badge/1128022629.svg)](https://doi.org/10.5281/zenodo.18149364)
+
+
+
 # SESC-SMBM (method-only demo)
 
 本仓库提供 SESC-SMBM 框架的“方法导向（method-oriented）”参考实现，用于理解算法结构与工作流程。
