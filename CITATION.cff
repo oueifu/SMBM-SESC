@@ -2,8 +2,12 @@ cff-version: 1.2.0
 title: "SESC-SMBM (method-only demo)"
 message: "If you use this software, please cite it as below."
 type: software
+
 authors:
   - family-names: Wang
     given-names: Yingfu
-version: 0.1.0
+
+version: 1.0.1
+doi: 10.5281/zenodo.18149364
+url: https://github.com/oueifu/SMBM-SESC
 license: MIT
